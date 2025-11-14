@@ -1,0 +1,101 @@
+product_id,name,category,price,cost,sku,stock_quantity,active,created_at,supplier
+PRD0001,Eco Lamp,Toys & Games,294.74,192.46,SKU-00001,337,No,2021-04-06,Global Goods
+PRD0002,Ultra Vacuum,Office,123.03,88.21,SKU-00002,193,No,2022-09-26,Summit Wholesale
+PRD0003,Advanced Chair,Automotive,89.41,64.5,SKU-00003,22,Yes,2024-01-09,Global Goods
+PRD0004,Classic Monitor,Sports & Outdoors,178.41,82.6,SKU-00004,257,Yes,2020-11-07,Global Goods
+PRD0005,Premium Desk,Pet Supplies,15.22,7.62,SKU-00005,445,Yes,2020-08-20,Global Goods
+PRD0006,Smart Camera,Apparel,245.52,166.33,SKU-00006,436,Yes,2024-07-15,Global Goods
+PRD0007,Portable Monitor,Pet Supplies,306.61,141.83,SKU-00007,35,Yes,2022-06-11,Summit Wholesale
+PRD0008,Premium Cookware Set,Electronics,268.53,186.99,SKU-00008,51,No,2021-05-31,Acme Supply
+PRD0009,Eco Blender,Office,280.69,155.13,SKU-00009,191,No,2021-03-28,Summit Wholesale
+PRD0010,Ultra Cookware Set,Apparel,241.81,124.05,SKU-00010,89,Yes,2023-04-03,Summit Wholesale
+PRD0011,Modern Grill,Apparel,58.66,35.86,SKU-00011,130,No,2022-03-04,Northwind Partners
+PRD0012,Modern Grill,Toys & Games,240.39,121.47,SKU-00012,226,Yes,2022-07-18,Global Goods
+PRD0013,Smart Vacuum,Toys & Games,77.73,45.44,SKU-00013,247,Yes,2022-01-06,Global Goods
+PRD0014,Compact Camera,Apparel,110.6,76.84,SKU-00014,11,No,2022-05-02,Northwind Partners
+PRD0015,Compact Tent,Home & Kitchen,319.61,227.18,SKU-00015,426,Yes,2021-12-15,Acme Supply
+PRD0016,Advanced Monitor,Beauty,221.1,151.94,SKU-00016,369,Yes,2020-10-28,Northwind Partners
+PRD0017,Smart Fitness Tracker,Pet Supplies,21.34,12.33,SKU-00017,67,Yes,2022-07-05,Acme Supply
+PRD0018,Classic Backpack,Beauty,54.93,35.09,SKU-00018,497,Yes,2024-07-07,Acme Supply
+PRD0019,Essential Lamp,Pet Supplies,338.91,187.52,SKU-00019,445,Yes,2020-12-23,Global Goods
+PRD0020,Premium Backpack,Beauty,302.45,212.77,SKU-00020,203,Yes,2020-10-07,Global Goods
+PRD0021,Eco Lamp,Garden,52.02,30.12,SKU-00021,383,Yes,2023-03-29,Acme Supply
+PRD0022,Premium Monitor,Beauty,170.3,113.56,SKU-00022,482,Yes,2021-11-18,Northwind Partners
+PRD0023,Modern Grill,Toys & Games,230.74,113.26,SKU-00023,23,Yes,2022-08-03,Global Goods
+PRD0024,Premium Speaker,Beauty,311.67,155.05,SKU-00024,232,Yes,2024-08-05,Global Goods
+PRD0025,Compact Keyboard,Sports & Outdoors,311.04,211.27,SKU-00025,426,No,2023-06-21,Acme Supply
+PRD0026,Eco Keyboard,Office,83.87,50.8,SKU-00026,120,Yes,2020-11-04,Acme Supply
+PRD0027,Ultra Grill,Office,30.59,16.72,SKU-00027,495,Yes,2023-11-13,Northwind Partners
+PRD0028,Advanced Monitor,Apparel,340.17,159.1,SKU-00028,170,Yes,2021-01-26,Summit Wholesale
+PRD0029,Premium Tent,Garden,80.43,42.27,SKU-00029,445,Yes,2022-10-17,Summit Wholesale
+PRD0030,Compact Blender,Toys & Games,301.86,151.12,SKU-00030,66,Yes,2021-06-26,Northwind Partners
+PRD0031,Eco Backpack,Home & Kitchen,131.8,95.68,SKU-00031,301,Yes,2020-02-19,Summit Wholesale
+PRD0032,Smart Blender,Sports & Outdoors,262.18,166.26,SKU-00032,381,Yes,2024-01-19,Global Goods
+PRD0033,Portable Desk,Apparel,47.08,29.49,SKU-00033,484,Yes,2024-06-08,Acme Supply
+PRD0034,Modern Monitor,Home & Kitchen,30.68,18.95,SKU-00034,205,No,2020-12-01,Global Goods
+PRD0035,Modern Speaker,Electronics,119.52,59.99,SKU-00035,64,Yes,2024-08-30,Acme Supply
+PRD0036,Classic Chair,Garden,110.27,69.13,SKU-00036,220,Yes,2020-12-21,Summit Wholesale
+PRD0037,Classic Vacuum,Beauty,150.7,111.46,SKU-00037,204,No,2020-10-22,Acme Supply
+PRD0038,Classic Camera,Toys & Games,137.26,69.1,SKU-00038,472,No,2020-07-27,Northwind Partners
+PRD0039,Premium Speaker,Automotive,42.83,30.35,SKU-00039,415,Yes,2024-09-24,Northwind Partners
+PRD0040,Compact Desk,Garden,122.08,60.16,SKU-00040,181,No,2020-06-08,Acme Supply
+PRD0041,Compact Lamp,Office,45.22,28.38,SKU-00041,79,No,2021-11-27,Northwind Partners
+PRD0042,Portable Tent,Garden,134.97,96.76,SKU-00042,293,Yes,2023-08-26,Northwind Partners
+PRD0043,Compact Grill,Toys & Games,19.84,10.83,SKU-00043,390,Yes,2022-11-21,Acme Supply
+PRD0044,Eco Backpack,Sports & Outdoors,202.55,119.56,SKU-00044,72,Yes,2020-10-12,Summit Wholesale
+PRD0045,Classic Cookware Set,Pet Supplies,125.9,72.96,SKU-00045,369,Yes,2024-10-29,Northwind Partners
+PRD0046,Eco Backpack,Sports & Outdoors,266.51,124.57,SKU-00046,41,Yes,2023-10-08,Global Goods
+PRD0047,Modern Chair,Pet Supplies,150.82,79.25,SKU-00047,262,Yes,2022-12-08,Global Goods
+PRD0048,Premium Lamp,Apparel,175.46,119.93,SKU-00048,23,Yes,2023-05-13,Northwind Partners
+PRD0049,Eco Headphones,Toys & Games,331.41,238.14,SKU-00049,391,Yes,2022-06-18,Acme Supply
+PRD0050,Premium Blender,Pet Supplies,263.98,135.02,SKU-00050,194,Yes,2024-04-03,Acme Supply
+PRD0051,Premium Cookware Set,Home & Kitchen,158.31,96.71,SKU-00051,39,Yes,2023-08-26,Global Goods
+PRD0052,Classic Lamp,Electronics,147.71,116.42,SKU-00052,87,No,2023-01-29,Northwind Partners
+PRD0053,Classic Tent,Electronics,92.73,60.84,SKU-00053,268,Yes,2023-05-14,Acme Supply
+PRD0054,Portable Headphones,Office,274.9,131.05,SKU-00054,324,Yes,2024-07-06,Summit Wholesale
+PRD0055,Portable Camera,Sports & Outdoors,90.33,45.28,SKU-00055,101,Yes,2021-04-19,Northwind Partners
+PRD0056,Essential Fitness Tracker,Pet Supplies,167.74,108.58,SKU-00056,296,No,2024-10-19,Acme Supply
+PRD0057,Portable Backpack,Pet Supplies,33.22,20.09,SKU-00057,155,Yes,2020-06-23,Acme Supply
+PRD0058,Ultra Speaker,Toys & Games,166.99,77.34,SKU-00058,188,Yes,2020-08-26,Northwind Partners
+PRD0059,Compact Chair,Garden,140.72,91.91,SKU-00059,488,Yes,2023-10-29,Summit Wholesale
+PRD0060,Portable Chair,Pet Supplies,180.46,141.7,SKU-00060,230,Yes,2022-12-03,Northwind Partners
+PRD0061,Ultra Monitor,Sports & Outdoors,23.31,16.26,SKU-00061,224,Yes,2023-02-04,Acme Supply
+PRD0062,Smart Cookware Set,Automotive,273.32,187.94,SKU-00062,26,Yes,2020-07-23,Acme Supply
+PRD0063,Premium Desk,Automotive,106.61,74.98,SKU-00063,336,Yes,2022-11-01,Northwind Partners
+PRD0064,Compact Monitor,Sports & Outdoors,321.69,179.69,SKU-00064,335,No,2021-02-04,Northwind Partners
+PRD0065,Smart Desk,Automotive,228.79,129.26,SKU-00065,65,Yes,2023-08-08,Acme Supply
+PRD0066,Eco Camera,Toys & Games,71.29,37.42,SKU-00066,485,No,2021-08-19,Summit Wholesale
+PRD0067,Essential Backpack,Electronics,110.57,80.26,SKU-00067,259,Yes,2022-11-12,Summit Wholesale
+PRD0068,Compact Cookware Set,Sports & Outdoors,65.16,48.28,SKU-00068,394,Yes,2023-09-21,Northwind Partners
+PRD0069,Classic Camera,Beauty,339.66,225.44,SKU-00069,385,No,2021-12-28,Summit Wholesale
+PRD0070,Smart Fitness Tracker,Pet Supplies,317.35,164.36,SKU-00070,347,No,2023-12-05,Acme Supply
+PRD0071,Classic Desk,Garden,152.34,77.19,SKU-00071,102,Yes,2022-02-15,Northwind Partners
+PRD0072,Modern Tent,Office,198.54,96.47,SKU-00072,433,Yes,2022-06-04,Northwind Partners
+PRD0073,Essential Lamp,Pet Supplies,317.8,159.4,SKU-00073,223,Yes,2021-11-20,Global Goods
+PRD0074,Portable Grill,Home & Kitchen,151.06,88.94,SKU-00074,191,Yes,2023-04-14,Northwind Partners
+PRD0075,Portable Headphones,Home & Kitchen,118.35,57.36,SKU-00075,365,Yes,2021-03-29,Summit Wholesale
+PRD0076,Eco Lamp,Pet Supplies,246.66,122.98,SKU-00076,361,No,2023-10-25,Northwind Partners
+PRD0077,Premium Blender,Toys & Games,83.32,41.85,SKU-00077,481,No,2020-12-11,Acme Supply
+PRD0078,Advanced Lamp,Electronics,26.23,15.66,SKU-00078,406,No,2020-07-14,Northwind Partners
+PRD0079,Modern Chair,Garden,15.59,9.83,SKU-00079,123,Yes,2022-06-23,Global Goods
+PRD0080,Eco Chair,Office,91.79,54.69,SKU-00080,340,Yes,2024-06-14,Acme Supply
+PRD0081,Premium Desk,Garden,182.49,145.25,SKU-00081,283,Yes,2023-04-28,Global Goods
+PRD0082,Eco Monitor,Automotive,343.55,185.1,SKU-00082,8,Yes,2020-07-28,Acme Supply
+PRD0083,Advanced Keyboard,Electronics,272.31,192.61,SKU-00083,170,Yes,2020-05-17,Acme Supply
+PRD0084,Ultra Camera,Sports & Outdoors,292.33,201.6,SKU-00084,356,No,2021-07-20,Summit Wholesale
+PRD0085,Premium Keyboard,Pet Supplies,22.57,11.75,SKU-00085,405,Yes,2020-05-10,Acme Supply
+PRD0086,Smart Desk,Automotive,346.3,221.65,SKU-00086,129,Yes,2021-08-16,Acme Supply
+PRD0087,Portable Tent,Home & Kitchen,304.37,172.33,SKU-00087,63,Yes,2023-09-19,Global Goods
+PRD0088,Modern Grill,Automotive,125.27,64.56,SKU-00088,354,No,2023-02-15,Acme Supply
+PRD0089,Premium Keyboard,Automotive,36.84,24.35,SKU-00089,421,Yes,2024-08-21,Acme Supply
+PRD0090,Portable Speaker,Electronics,121.49,67.24,SKU-00090,228,No,2021-06-01,Global Goods
+PRD0091,Portable Vacuum,Home & Kitchen,257.12,197.74,SKU-00091,314,No,2022-05-03,Northwind Partners
+PRD0092,Premium Monitor,Automotive,133.53,97.53,SKU-00092,347,Yes,2020-04-06,Summit Wholesale
+PRD0093,Compact Monitor,Pet Supplies,21.83,10.34,SKU-00093,398,Yes,2023-01-30,Global Goods
+PRD0094,Compact Blender,Apparel,62.17,37.77,SKU-00094,189,Yes,2023-10-11,Northwind Partners
+PRD0095,Compact Backpack,Garden,134.76,75.47,SKU-00095,142,Yes,2020-12-18,Northwind Partners
+PRD0096,Essential Vacuum,Garden,141.58,91.54,SKU-00096,134,Yes,2023-10-18,Summit Wholesale
+PRD0097,Compact Lamp,Pet Supplies,78.06,38.84,SKU-00097,37,No,2021-06-20,Global Goods
+PRD0098,Premium Fitness Tracker,Office,237.07,165.56,SKU-00098,281,Yes,2022-07-20,Summit Wholesale
+PRD0099,Essential Fitness Tracker,Office,182.98,90.11,SKU-00099,102,Yes,2022-01-05,Global Goods
+PRD0100,Eco Camera,Garden,204.57,125.52,SKU-00100,282,Yes,2020-09-24,Northwind Partners

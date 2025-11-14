@@ -1,0 +1,21 @@
+Prompts for Cursor IDE Exercise:
+
+1. Generate Synthetic E‑Commerce Data:
+Generate 5 synthetic e-commerce datasets as CSV files: customers.csv, products.csv, orders.csv, order_items.csv, and payments.csv.
+Each file must contain realistic fields, valid foreign keys, and at least 100 rows.
+Ensure consistency between customers → orders → order_items → products → payments.
+
+2. Generate Python Code to Ingest Data into SQLite:
+Create a SQLite database named ecommerce.db with proper schemas for all 5 e-commerce tables.
+Read the generated CSV files.
+Insert the data into the corresponding tables.
+Use pandas for CSV parsing and sqlite3 for database operations.
+Include error handling and idempotent table creation.
+
+3. SQL Query Prompt:
+Write an SQL query that joins customers, orders, order_items, products, and payments to produce a consolidated sales report.
+The output should include: customer name, product name, quantity, price, total amount paid, and order date.
+Ensure correct join relationships and alias all tables.
+
+4. GitHub Push Instructions Prompt:
+Provide clean and minimal Git commands to initialize a repo, add all project files, commit them with a meaningful message, set a remote GitHub repository, and push to the main branch.
